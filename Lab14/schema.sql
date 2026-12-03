@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS php_lab14
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE php_lab14;
+
+CREATE TABLE IF NOT EXISTS books (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    code VARCHAR(10) NOT NULL,
+    title VARCHAR(150) NOT NULL,
+    copies SMALLINT UNSIGNED NOT NULL,
+    UNIQUE KEY uq_books_code (code)
+) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
